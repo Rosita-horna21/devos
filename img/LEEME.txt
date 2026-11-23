@@ -1,0 +1,8 @@
+ICONOS REALISTAS (opcional)
+Guarda aqui imagenes PNG con fondo transparente con estos nombres exactos.
+Si un archivo no existe, la pagina usa el emoji automaticamente.
+
+past.png  passive.png  continuous.png  going.png  will.png
+modals.png  imperatives.png  reported.png  mail.png
+
+Sugerencia: iconos 3D gratuitos de "Fluent Emoji 3D" (Microsoft, licencia MIT) o "3dicons.co".
