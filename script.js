@@ -63,7 +63,7 @@ const done = new Set();
 let z = 10, openCount = 0;
 
 // ===== Boot screen =====
-const lines = ['> Loading DevOS...','> Checking coffee level... OK','> Connecting to the agency...','> Welcome, Developer.'];
+const lines = ['> Loading DevOS...','> Checking coffee level... OK','> Connecting to the agency...','> Fork contribution by isaacruzz2024-rhc... OK','> Welcome, Developer.'];
 let li = 0, ci = 0;
 const bootEl = $('#bootText');
 function typeBoot(){
